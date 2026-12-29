@@ -1,0 +1,10 @@
+# Environment files (API keys)
+.env
+*.env
+
+# Python cache files
+__pycache__/
+*.pyc
+
+# Backup files
+*.save
